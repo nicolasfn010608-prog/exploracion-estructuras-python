@@ -1,6 +1,8 @@
 peliculas = ["El Ascenso de las Tortugas Ninja", "The Boys", "Hazbin Hotel"]
 
-coordenadas = (10.5, -74.2)
+# coordenadas[0] = 10.5
+# Error: TypeError: 'tuple' object does not support item assignment
+# Explicación: Las tuplas son inmutables y no permiten reasignar sus elementos.
 
 lenguajes = {"Python", "C++", "Python", "HTML"}
 
